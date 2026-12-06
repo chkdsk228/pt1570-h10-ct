@@ -1,0 +1,564 @@
+=== 提取的错误行 ===
+73783:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/cls_flower.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/ipkg-aarch64_cortex-a53/kmod-sched-flower/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/ipkg-aarch64_cortex-a53/kmod-sched-flower/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73791:( rm -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-flower.missing; ( export READELF=aarch64-openwrt-linux-musl-readelf OBJCOPY=aarch64-openwrt-linux-musl-objcopy XARGS="xargs -r"; /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/gen-dependencies.sh "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/ipkg-aarch64_cortex-a53/kmod-sched-flower"; ) | while read FILE; do grep -qxF "$FILE" /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-flower.provides || echo "$FILE" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-flower.missing; done; if [ -f "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-flower.missing" ]; then echo "Package kmod-sched-flower is missing dependencies for the following libraries:" >&2; cat "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-flower.missing" >&2; false; fi; )
+73817:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/sch_mqprio_lib.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/ipkg-aarch64_cortex-a53/kmod-sched-mqprio-common/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/ipkg-aarch64_cortex-a53/kmod-sched-mqprio-common/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73825:( rm -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio-common.missing; ( export READELF=aarch64-openwrt-linux-musl-readelf OBJCOPY=aarch64-openwrt-linux-musl-objcopy XARGS="xargs -r"; /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/gen-dependencies.sh "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/ipkg-aarch64_cortex-a53/kmod-sched-mqprio-common"; ) | while read FILE; do grep -qxF "$FILE" /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio-common.provides || echo "$FILE" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio-common.missing; done; if [ -f "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio-common.missing" ]; then echo "Package kmod-sched-mqprio-common is missing dependencies for the following libraries:" >&2; cat "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio-common.missing" >&2; false; fi; )
+73851:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/sch_mqprio.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/ipkg-aarch64_cortex-a53/kmod-sched-mqprio/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/ipkg-aarch64_cortex-a53/kmod-sched-mqprio/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73859:( rm -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio.missing; ( export READELF=aarch64-openwrt-linux-musl-readelf OBJCOPY=aarch64-openwrt-linux-musl-objcopy XARGS="xargs -r"; /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts/gen-dependencies.sh "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/ipkg-aarch64_cortex-a53/kmod-sched-mqprio"; ) | while read FILE; do grep -qxF "$FILE" /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio.provides || echo "$FILE" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio.missing; done; if [ -f "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio.missing" ]; then echo "Package kmod-sched-mqprio is missing dependencies for the following libraries:" >&2; cat "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/kmod-sched-mqprio.missing" >&2; false; fi; )
+73900:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/aead.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-aead/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-aead/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73908:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/ccm.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-ccm/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-ccm/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73916:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/cmac.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-cmac/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-cmac/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73924:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/ctr.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-ctr/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-ctr/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73932:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/gcm.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-gcm/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-gcm/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73940:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/lib/crypto/gf128mul.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-gf128/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-gf128/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73948:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/ghash-generic.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-ghash/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-ghash/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73956:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/crypto_hash.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-hash/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-hash/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73964:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/hmac.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-hmac/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-hmac/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73971:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/cryptomgr.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-manager/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-manager/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73979:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/crypto_null.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-null/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-null/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73987:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/drbg.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/jitterentropy_rng.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/rng.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-rng/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-rng/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+73995:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/geniv.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-geniv/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-geniv/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74002:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/seqiv.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-seqiv/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-seqiv/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74009:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/sha1.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/lib/crypto/libsha1.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-sha1/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-sha1/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74017:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/sha3_generic.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-sha3/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-sha3/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74025:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/crypto/sha512.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/lib/crypto/libsha512.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-sha512/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-crypto-sha512/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74032:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/lib/crc/crc-ccitt.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-lib-crc-ccitt/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-lib-crc-ccitt/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74039:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/drivers/net/macvlan.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-macvlan/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-macvlan/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74046:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/ipv4/netfilter/nf_reject_ipv4.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-reject/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-reject/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74053:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/ipv6/netfilter/nf_reject_ipv6.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-reject6/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-reject6/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74060:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nf_conntrack.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/ipv4/netfilter/nf_defrag_ipv4.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/ipv6/netfilter/nf_defrag_ipv6.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-conntrack/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-conntrack/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74068:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nf_log_syslog.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-log/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-log/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74077:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nf_nat.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-nat/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-nat/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74085:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nf_flow_table.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-flow/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-flow/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74093:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nfnetlink.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nfnetlink/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nfnetlink/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74101:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nf_conntrack_netlink.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-conntrack-netlink/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nf-conntrack-netlink/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74108:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nf_tables.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_ct.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_hash.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_limit.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_log.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_numgen.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_quota.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_redir.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_reject.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/ipv4/netfilter/nft_reject_ipv4.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/ipv6/netfilter/nft_reject_ipv6.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_reject_inet.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nft-core/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nft-core/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74118:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_nat.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_chain_nat.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_masq.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nft-nat/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nft-nat/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74126:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nf_flow_table_inet.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_flow_offload.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nft-offload/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nft-offload/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74133:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_fib.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/netfilter/nft_fib_inet.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/ipv4/netfilter/nft_fib_ipv4.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/ipv6/netfilter/nft_fib_ipv6.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nft-fib/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-nft-fib/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74140:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/drivers/net/slip/slhc.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-slhc/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-slhc/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74147:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/drivers/net/ppp/ppp_async.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/drivers/net/ppp/ppp_generic.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-ppp/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-ppp/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74154:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/drivers/net/ppp/pppox.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-pppox/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-pppox/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74161:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/drivers/net/ppp/pppoe.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-pppoe/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-pppoe/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74168:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/drivers/net/ppp/ppp_mppe.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-mppe/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-mppe/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74175:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/sch_ingress.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/sch_hfsc.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/sch_htb.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/sch_tbf.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/cls_basic.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/cls_fw.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/cls_route.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/cls_flow.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/cls_u32.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/em_u32.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/act_gact.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/act_mirred.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/act_skbedit.ko /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/cls_matchall.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-core/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-core/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74189:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/act_police.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-act-police/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-act-police/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74197:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/cls_flower.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-flower/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-flower/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74205:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/sch_mqprio_lib.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-mqprio-common/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-mqprio-common/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+74213:for mod in /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/net/sched/sch_mqprio.ko; do if grep -q "${mod##/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/}" "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/modules.builtin"; then echo "NOTICE: module '$mod' is built-in."; elif [ -e $mod ]; then mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-mqprio/lib/modules/6.18.64 ; cp -fpR -L $mod /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/packages/.pkgdir/kmod-sched-mqprio/lib/modules/6.18.64/ ; else echo "ERROR: module '$mod' is missing." >&2; exit 1; fi; done;
+80068:libxt_icmp.h:112:21: warning: inlining failed in call to 'parse_range': call is unlikely and code size would grow [-Winline]
+80074:libxt_icmp.h:112:21: warning: inlining failed in call to 'parse_range': call is unlikely and code size would grow [-Winline]
+80086:libxt_icmp.h:112:21: warning: inlining failed in call to 'parse_range': call is unlikely and code size would grow [-Winline]
+80092:libxt_icmp.h:112:21: warning: inlining failed in call to 'parse_range': call is unlikely and code size would grow [-Winline]
+80141:libxt_icmp.h:112:21: warning: inlining failed in call to 'parse_range': call is unlikely and code size would grow [-Winline]
+80147:libxt_icmp.h:112:21: warning: inlining failed in call to 'parse_range': call is unlikely and code size would grow [-Winline]
+80192:libxt_icmp.h:112:21: warning: inlining failed in call to 'parse_range': call is unlikely and code size would grow [-Winline]
+80198:libxt_icmp.h:112:21: warning: inlining failed in call to 'parse_range': call is unlikely and code size would grow [-Winline]
+80703:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80710:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80717:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80723:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80729:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80735:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80741:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80747:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80753:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80759:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80765:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80771:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80777:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80783:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80789:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80795:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80813:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80820:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80827:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80833:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80839:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80845:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80851:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80857:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80863:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80869:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80875:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80881:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80887:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80893:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80899:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80905:xshared.c:414:13: warning: inlining failed in call to 'xs_has_arg': call is unlikely and code size would grow [-Winline]
+80925:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+80933:nft-ruleparse.h:86:38: warning: inlining failed in call to 'nft_xt_ctx_get_dreg': call is unlikely and code size would grow [-Winline]
+80942:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+80950:nft-ruleparse.h:86:38: warning: inlining failed in call to 'nft_xt_ctx_get_dreg': call is unlikely and code size would grow [-Winline]
+80958:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+80964:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+80972:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+80981:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+80989:nft-ruleparse.h:86:38: warning: inlining failed in call to 'nft_xt_ctx_get_dreg': call is unlikely and code size would grow [-Winline]
+80997:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+81006:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+81019:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+81025:nft-ruleparse.h:57:38: warning: inlining failed in call to 'nft_xt_ctx_get_sreg': call is unlikely and code size would grow [-Winline]
+98604:***
+98605:*** Checking for compilation programs...
+99512:***
+99513:*** The DNSSEC root key file in /etc/unbound/root.key was not found.
+99514:*** This file is needed for the verification of DNSSEC responses.
+99515:*** Use the command: unbound-anchor -a "/etc/unbound/root.key"
+99516:*** to generate or update it.
+99517:*** 
+99519:*** GnuTLS will be build as a static library. That means that library
+99520:*** constructors for gnutls_global_init will not be made available to
+99521:*** linking applications. If you are building that library for arbitrary
+99522:*** applications to link, do not enable static linking.
+106930:make[5]: *** [/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/include/image.mk:385: target-dir-5f95abd6] Error 2
+106931:make[5]: *** Waiting for unfinished jobs....
+106960:make[4]: *** [Makefile:20: install] Error 2
+106962:make[3]: *** [Makefile:12: install] Error 2
+106965:    ERROR: target/linux failed to build.
+106966:make[2]: *** [target/Makefile:30: target/linux/install] Error 1
+106968:make[1]: *** [target/Makefile:26: /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/stamp/.target_install] Error 2
+106970:make: *** [/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/include/toplevel.mk:272: world] Error 2
+
+=== build.log 末尾 300 行 ===
+install -m0755 /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/curl-default/curl-8.23.0/ipkg-install/usr/bin/curl /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/curl-default/curl-8.23.0/.pkgdir/curl/usr/bin/
+touch /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/curl-default/curl-8.23.0/.pkgdir/curl.installed
+mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/stamp
+SHELL= flock /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/curl-default/curl-8.23.0/.pkgdir/curl/. /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/'
+touch /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/stamp/.curl_installed
+make[3]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/feeds/packages/net/curl'
+time: package/feeds/packages/curl/default/compile#32.88#12.26#36.58
+make[2]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct'
+make[2]: Entering directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct'
+make[2]: warning: -j1 forced in submake: resetting jobserver mode.
+mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/
+find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/targets/rtl9617c/generic/packages /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/base /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/luci /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/packages /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/routing /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/telephony /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/video -maxdepth 1 -name '*.apk' \
+	-printf '%p %s %T@\n' 2>/dev/null | LC_ALL=C sort > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c.list.new
+if cmp -s /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c.list.new /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c.list && \
+   [ -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c/packages.adb ]; then \
+	rm -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c.list.new; \
+else \
+		rm -rf /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c; mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c;   ln -s /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/targets/rtl9617c/generic/packages/*.apk /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c || true;   ln -s /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/base/*.apk /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c || true;   ln -s /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/luci/*.apk /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c || true;   ln -s /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/packages/*.apk /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c || true;     ln -s /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/packages/aarch64_cortex-a53/rtl9617c/*.apk /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c || true;     \
+	mv /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c.list.new /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c.list; \
+fi
+[ -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c/packages.adb ] || \
+(cd /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c && /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/apk mkndx \
+		--root /home/runner/work/pt1570-h10-ct/pt1570-h10-ct \
+		--keys-dir /home/runner/work/pt1570-h10-ct/pt1570-h10-ct \
+		--allow-untrusted \
+		--sign /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/private-key.pem \
+		--output packages.adb \
+		*.apk; \
+)
+Index has 187 packages (of which 187 are new)
+find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/root-rtl9617c -type d | xargs -r chmod 0755
+rm -rf /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root.orig-rtl9617c
+mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/tmp
+IPKG_INSTROOT=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/fakeroot /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/apk --root /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c --keys-dir /home/runner/work/pt1570-h10-ct/pt1570-h10-ct --no-logfile --preserve-env add --no-cache --initdb --no-scripts --arch aarch64_cortex-a53 --repositories-file /dev/null --repository file:///home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c/packages.adb  $(cat /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/apk_install_list)
+(  1/116) Installing libgcc1 (14.4.0-r5)
+(  2/116) Installing libc (1.2.6-r5)
+(  3/116) Installing libopenssl3 (3.5.9-r2)
+(  4/116) Installing libubox20261103 (2026.11.03~a396f38a-r1)
+(  5/116) Installing libuclient20201210 (2026.06.07~daad21fa-r1)
+(  6/116) Installing uclient-fetch (2026.06.07~daad21fa-r1)
+(  7/116) Installing zlib (2.3.3-r2)
+(  8/116) Installing apk-openssl (3.0.5-r4)
+(  9/116) Installing busybox (1.38.0-r5)
+( 10/116) Installing ubi-utils (2.3.1-r1)
+( 11/116) Installing libubus20261028 (2026.10.28~db20eff5-r1)
+( 12/116) Installing libuci20250120 (2025.12.02~66127cd7-r1)
+( 13/116) Installing libjson-c5 (0.19-r3)
+( 14/116) Installing libblobmsg-json20261103 (2026.11.03~a396f38a-r1)
+( 15/116) Installing ubusd (2026.10.28~db20eff5-r1)
+( 16/116) Installing ubus (2026.10.28~db20eff5-r1)
+( 17/116) Installing ubox (2026.11.15~b0635f42-r1)
+( 18/116) Installing fstools (2026.11.07~5e371ecf-r1)
+( 19/116) Installing fwtool (2025.10.03~04cd252e-r1)
+( 20/116) Installing jsonfilter (2026.03.16~b9034210-r1)
+( 21/116) Installing jshn (2026.11.03~a396f38a-r1)
+( 22/116) Installing libnl-tiny1 (2025.12.02~40493a65-r1)
+( 23/116) Installing libudebug (2026.09.25~6726e98a)
+( 24/116) Installing libucode20261009 (2026.10.28~dfc64d41-r1)
+( 25/116) Installing ucode (2026.10.28~dfc64d41-r1)
+( 26/116) Installing ucode-mod-fs (2026.10.28~dfc64d41-r1)
+( 27/116) Installing ucode-mod-ubus (2026.10.28~dfc64d41-r1)
+( 28/116) Installing ucode-mod-uci (2026.10.28~dfc64d41-r1)
+( 29/116) Installing ucode-mod-uloop (2026.10.28~dfc64d41-r1)
+( 30/116) Installing netifd (2026.10.28~a1e39a45-r1)
+( 31/116) Installing openwrt-keyring (2025.12.11~14e1f88b-r1)
+( 32/116) Installing libjson-script20261103 (2026.11.03~a396f38a-r1)
+( 33/116) Installing procd (2026.11.03~fb611687-r3)
+( 34/116) Installing procd-seccomp (2026.11.03~fb611687-r3)
+( 35/116) Installing ucode-mod-digest (2026.10.28~dfc64d41-r1)
+( 36/116) Installing usign (2025.10.03~c4c72b1b-r1)
+( 37/116) Installing base-files (1~dfa7500)
+( 38/116) Installing ca-bundle (20260816-r2)
+( 39/116) Installing cgi-io (2026.07.21~31cb3c89-r1)
+( 40/116) Installing kernel (6.18.64~3a888ffa7d8a789d6401b2b173525d6c-r1)
+( 41/116) Installing kmod-nf-conntrack (6.18.64-r1)
+( 42/116) Installing kmod-nfnetlink (6.18.64-r1)
+( 43/116) Installing kmod-nf-conntrack-netlink (6.18.64-r1)
+( 44/116) Installing libmnl0 (1.0.5-r2)
+( 45/116) Installing libnfnetlink0 (1.0.2-r1)
+( 46/116) Installing libnetfilter-conntrack3 (1.1.1-r1)
+( 47/116) Installing libgmp10 (6.3.0-r2)
+( 48/116) Installing libnettle8 (3.10.2-r1)
+( 49/116) Installing jansson4 (2.15.1-r1)
+( 50/116) Installing kmod-nf-log (6.18.64-r1)
+( 51/116) Installing kmod-nf-nat (6.18.64-r1)
+( 52/116) Installing kmod-nf-reject (6.18.64-r1)
+( 53/116) Installing kmod-nf-reject6 (6.18.64-r1)
+( 54/116) Installing kmod-nft-core (6.18.64-r1)
+( 55/116) Installing libnftnl11 (1.3.2-r1)
+( 56/116) Installing nftables-json (1.1.7-r1)
+( 57/116) Installing dnsmasq-full (2.93-r12)
+( 58/116) Installing dropbear (2026.94-r3)
+( 59/116) Installing kmod-nft-fib (6.18.64-r1)
+( 60/116) Installing kmod-nft-nat (6.18.64-r1)
+( 61/116) Installing kmod-nft-fullcone (6.18.64.2023.05.17~07d93b62-r4)
+( 62/116) Installing kmod-nf-flow (6.18.64-r1)
+( 63/116) Installing kmod-nft-offload (6.18.64-r1)
+( 64/116) Installing firewall4 (2026.11.08~3722eadc-r1)
+( 65/116) Installing getrandom (2026.11.15~b0635f42-r1)
+( 66/116) Installing kmod-crypto-hash (6.18.64-r1)
+( 67/116) Installing kmod-crypto-sha1 (6.18.64-r1)
+( 68/116) Installing kmod-gpio-button-hotplug (6.18.64-r7)
+( 69/116) Installing kmod-lib-crc-ccitt (6.18.64-r1)
+( 70/116) Installing kmod-macvlan (6.18.64-r1)
+( 71/116) Installing kmod-slhc (6.18.64-r1)
+( 72/116) Installing kmod-ppp (6.18.64-r1)
+( 73/116) Installing kmod-mppe (6.18.64-r1)
+( 74/116) Installing kmod-pppox (6.18.64-r1)
+( 75/116) Installing kmod-pppoe (6.18.64-r1)
+( 76/116) Installing libiwinfo-data (2026.05.26~66bdd1a0-r1)
+( 77/116) Installing libiwinfo20230701 (2026.05.26~66bdd1a0-r1)
+( 78/116) Installing liblucihttp0 (2023.03.15~9b5b683f-r1)
+( 79/116) Installing liblucihttp-ucode (2023.03.15~9b5b683f-r1)
+( 80/116) Installing libpthread (1.2.6-r5)
+( 81/116) Installing libustream-openssl20201210 (2026.03.01~99f1c0db-r1)
+( 82/116) Installing logd (2026.11.15~b0635f42-r1)
+( 83/116) Installing rpcd (2026.10.28~469d7852-r1)
+( 84/116) Installing rpcd-mod-file (2026.10.28~469d7852-r1)
+( 85/116) Installing rpcd-mod-luci (20261111-r1)
+( 86/116) Installing rpcd-mod-ucode (2026.10.28~469d7852-r1)
+( 87/116) Installing ucode-mod-html (1)
+( 88/116) Installing ucode-mod-log (2026.10.28~dfc64d41-r1)
+( 89/116) Installing luci-base (26.328.10257~6839c87)
+( 90/116) Installing luci-app-package-manager (26.328.10257~6839c87)
+( 91/116) Installing luci-app-firewall (26.328.10257~6839c87)
+( 92/116) Installing luci-lib-uqr (26.328.10257~6839c87)
+( 93/116) Installing rpcd-mod-iwinfo (2026.10.28~469d7852-r1)
+( 94/116) Installing luci-mod-network (26.328.10257~6839c87)
+( 95/116) Installing luci-mod-status (26.328.10257~6839c87)
+( 96/116) Installing luci-mod-system (26.328.10257~6839c87)
+( 97/116) Installing luci-mod-admin-full (26.328.10257~6839c87)
+( 98/116) Installing luci-proto-ipv6 (26.328.10257~6839c87)
+( 99/116) Installing luci-proto-ppp (26.328.10257~6839c87)
+(100/116) Installing luci-theme-bootstrap (26.328.10257~6839c87)
+(101/116) Installing rpcd-mod-rrdns (20170710)
+(102/116) Installing uhttpd (2026.11.05~93b05e0b-r1)
+(103/116) Installing uhttpd-mod-ubus (2026.11.05~93b05e0b-r1)
+(104/116) Installing luci-light (26.328.10257~6839c87)
+(105/116) Installing luci (26.328.10257~6839c87)
+(106/116) Installing mtd (29)
+(107/116) Installing nand-utils (2.3.1-r1)
+(108/116) Installing odhcp6c (2026.06.27~10a52220-r4)
+(109/116) Installing odhcpd-ipv6only (2026.11.17~4580970d-r1)
+(110/116) Installing shellsync (0.2-r2)
+(111/116) Installing ppp (2.5.5-r1)
+(112/116) Installing ppp-mod-pppoe (2.5.5-r1)
+(113/116) Installing procd-ujail (2026.11.03~fb611687-r3)
+(114/116) Installing uci (2025.12.02~66127cd7-r1)
+(115/116) Installing urandom-seed (3)
+(116/116) Installing urngd (2025.10.03~f17e33d9-r1)
+OK: 16.4 MiB in 116 packages
+rm -rf /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/run
+cp -fpR /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root.orig-rtl9617c
+add alternative: /usr/bin/ssh-keygen -> /usr/sbin/dropbear
+add alternative: /usr/bin/scp -> /usr/sbin/dropbear
+add alternative: /usr/bin/ssh -> /usr/sbin/dropbear
+add alternative: /sbin/logread -> /usr/libexec/logread-ubox
+add alternative: /sbin/rmmod -> /sbin/kmodloader
+add alternative: /sbin/insmod -> /sbin/kmodloader
+add alternative: /sbin/lsmod -> /sbin/kmodloader
+add alternative: /sbin/modinfo -> /sbin/kmodloader
+add alternative: /sbin/modprobe -> /sbin/kmodloader
+add alternative: /usr/bin/wget -> /bin/uclient-fetch
+Enabling boot
+Enabling cron
+Enabling dnsmasq
+Enabling done
+Enabling dropbear
+Enabling firewall
+Enabling gpio_switch
+Enabling led
+Enabling log
+Enabling network
+Enabling odhcpd
+Enabling packet_steering
+Enabling rpcd
+Enabling sysctl
+Enabling sysfixtime
+Enabling sysntpd
+Enabling system
+Enabling ubihealthd
+Enabling ucitrack
+Enabling uhttpd
+Enabling umount
+Enabling urandom_seed
+Enabling urngd
+rm -rf /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/boot /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/tmp/* /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/lib/apk/db/*.post-install* /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/usr/lib/opkg/info/*.postinst* /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/usr/lib/opkg/lists/* /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/var/lock/*.lock
+find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/ -mindepth 1 -execdir touch -hcd "@1796532658" "{}" +
+touch -hcd "@1796532658" /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c
+rm -rf /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/rootfs-cache-rtl9617c
+mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/rootfs-cache-rtl9617c
+cp -a /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/rootfs-cache-rtl9617c/root
+cp -a /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root.orig-rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/rootfs-cache-rtl9617c/root.orig
+echo f9027036be46a6de3dd9eb95b0da7dde5bb76981a3f710427842f522044b77de > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/rootfs-cache-rtl9617c/key
+make[2]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct'
+make[2]: Entering directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct'
+make[3]: Entering directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux'
+make[4]: Entering directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/rtl9617c'
+rm -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/init
+{ stamp=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.kbuild_image; key="$(printf '%s' 'make -C /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64 KCFLAGS="-fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl=staging_dir/target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl=staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl -fno-caller-saves " KAFLAGS="-fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl=staging_dir/target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl=staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl" HOSTCFLAGS="-O2 -I/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Sun Dec  6 04:50:58 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/lib" CONFIG_SHELL="bash" V='\'''\''  cmd_syscalls=  CC="ccache aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.18.64  Image' | /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/mkhash md5)"; [ "$(cat $stamp 2>/dev/null)" = "$key" ] && [ -z "$(find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64 /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl/bin  \( -path '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.*' ! -path '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config' \) -prune -o ! -type d -newer $stamp -print -quit)" ] || { rm -f $stamp;  make -C /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64 KCFLAGS="-fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl=staging_dir/target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl=staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl -fno-caller-saves " KAFLAGS="-fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl=staging_dir/target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl=staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl" HOSTCFLAGS="-O2 -I/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Sun Dec  6 04:50:58 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/lib" CONFIG_SHELL="bash" V=''  cmd_syscalls=  CC="ccache aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.18.64  Image && echo "$key" > $stamp; }; }
+make[5]: Entering directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64'
+  MODPOST vmlinux.symvers
+make[5]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64'
+cmp -s /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/vmlinux /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/vmlinux.debug || { aarch64-openwrt-linux-musl-objcopy -O binary -R .reginfo -R .notes -R .note -R .comment -R .mdebug -R .note.gnu.build-id -S /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/vmlinux /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/vmlinux; aarch64-openwrt-linux-musl-objcopy -R .reginfo -R .notes -R .note -R .comment -R .mdebug -R .note.gnu.build-id -S /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/vmlinux /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/vmlinux.elf; cp -fpR /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/vmlinux /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/vmlinux.debug;  cp -fpR /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/arch/arm64/boot//Image /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/Image;  }
+SHELL= flock /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/tmp/.gen-initramfs.flock -c '{   		{ rm -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config.prev; mv /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config.old; 	{ grep -v -e INITRAMFS -e CONFIG_RD_ -e CONFIG_BLK_DEV_INITRD /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config.old > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config; echo '\''CONFIG_BLK_DEV_INITRD=y'\'' >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config; echo '\''file /init /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/generic/other-files/init 0755 0 0'\'' > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64.init-cpio-list; echo '\''CONFIG_INITRAMFS_SOURCE="/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64.init-cpio-list /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/generic/image/initramfs-base-files.txt"'\'' >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config; }; echo "# CONFIG_INITRAMFS_PRESERVE_MTIME is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config; echo "CONFIG_INITRAMFS_ROOT_UID=1001" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config; echo "CONFIG_INITRAMFS_ROOT_GID=1001" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;  echo "# CONFIG_INITRAMFS_FORCE is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;  echo "CONFIG_INITRAMFS_COMPRESSION_NONE=y" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;   echo "# CONFIG_INITRAMFS_COMPRESSION_GZIP is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_INITRAMFS_COMPRESSION_BZIP2 is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_INITRAMFS_COMPRESSION_LZMA is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_INITRAMFS_COMPRESSION_LZO is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_INITRAMFS_COMPRESSION_XZ is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_INITRAMFS_COMPRESSION_LZ4 is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_INITRAMFS_COMPRESSION_ZSTD is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;   	  echo "# CONFIG_RD_GZIP is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_RD_BZIP2 is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_RD_LZMA is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_RD_LZO is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_RD_XZ is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_RD_LZ4 is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;     echo "# CONFIG_RD_ZSTD is not set" >> /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config;   }; rm -rf /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/usr/initramfs_data.cpio*;  make -C /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64 KCFLAGS="-fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl=staging_dir/target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl=staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl -fno-caller-saves " KAFLAGS="-fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl=target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl=staging_dir/target-aarch64_cortex-a53_musl -fmacro-prefix-map=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl=staging_dir/toolchain-aarch64_cortex-a53_gcc-14.4.0_musl" HOSTCFLAGS="-O2 -I/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/include -Wall -Wmissing-prototypes -Wstrict-prototypes" CROSS_COMPILE="aarch64-openwrt-linux-musl-" ARCH="arm64" KBUILD_HAVE_NLS=no KBUILD_BUILD_USER="" KBUILD_BUILD_HOST="" KBUILD_BUILD_TIMESTAMP="Sun Dec  6 04:50:58 2026" KBUILD_BUILD_VERSION="0" KBUILD_HOSTLDFLAGS="-L/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/lib" CONFIG_SHELL="bash" V='\'''\''  cmd_syscalls=  CC="ccache aarch64-openwrt-linux-musl-gcc" KERNELRELEASE=6.18.64   Image; 	cmp -s /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/vmlinux /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/vmlinux-initramfs.debug || { aarch64-openwrt-linux-musl-objcopy -O binary -R .reginfo -R .notes -R .note -R .comment -R .mdebug -R .note.gnu.build-id -S /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/vmlinux /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/vmlinux-initramfs; aarch64-openwrt-linux-musl-objcopy -R .reginfo -R .notes -R .note -R .comment -R .mdebug -R .note.gnu.build-id -S /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/vmlinux /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/vmlinux-initramfs.elf; cp -fpR /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/vmlinux /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/vmlinux-initramfs.debug;  cp -fpR /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/arch/arm64/boot//Image /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/Image-initramfs;  };  }';
+make[5]: Entering directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/rtl9617c'
+make[5]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+  SYNC    include/config/auto.conf.cmd
+  GEN     usr/initramfs_data.cpio
+  COPY    usr/initramfs_inc_data
+  AS      usr/initramfs_data.o
+  AR      usr/built-in.a
+  AR      built-in.a
+  AR      vmlinux.a
+  LD      vmlinux.o
+  MODPOST vmlinux.symvers
+  KSYMS   .tmp_vmlinux0.kallsyms.S
+  AS      .tmp_vmlinux0.kallsyms.o
+  LD      .tmp_vmlinux1
+  NM      .tmp_vmlinux1.syms
+  KSYMS   .tmp_vmlinux1.kallsyms.S
+  AS      .tmp_vmlinux1.kallsyms.o
+  LD      .tmp_vmlinux2
+  NM      .tmp_vmlinux2.syms
+  KSYMS   .tmp_vmlinux2.kallsyms.S
+  AS      .tmp_vmlinux2.kallsyms.o
+  LD      vmlinux.unstripped
+  NM      System.map
+  SORTTAB vmlinux.unstripped
+  OBJCOPY vmlinux
+  GEN     modules.builtin.modinfo
+  GEN     modules.builtin
+  OBJCOPY arch/arm64/boot/Image
+make[5]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64'
+touch /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.image
+{ state="$( ( cd /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c && find . -printf '%P %y %m %U %G %s %l\n' | LC_ALL=C sort && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 -r cat; ) | /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/mkhash sha256; find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/targets/rtl9617c/generic -maxdepth 1 -type f ! -name sha256sums ! -name profiles.json ! -name '*.buildinfo' -printf '%f %s\n' 2>/dev/null | LC_ALL=C sort; find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/json_info_files -maxdepth 1 -type f -printf '%f %s\n' 2>/dev/null | LC_ALL=C sort )"; [ "$state" = "$(cat /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/.image_install 2>/dev/null)" ] && [ -z "$(find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic -maxdepth 1 ! -type d -newer /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/.image_install -print -quit 2>/dev/null; find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64 /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/image /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/include /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/scripts /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/.config \( -path '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.*' ! -path '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/.config' \) -prune -o ! -type d -newer /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/.image_install -print -quit 2>/dev/null)" ] || { rm -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/.image_install; make -C image compile install TARGET_BUILD= && { ( cd /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c && find . -printf '%P %y %m %U %G %s %l\n' | LC_ALL=C sort && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 -r cat; ) | /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/mkhash sha256; find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/targets/rtl9617c/generic -maxdepth 1 -type f ! -name sha256sums ! -name profiles.json ! -name '*.buildinfo' -printf '%f %s\n' 2>/dev/null | LC_ALL=C sort; find /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/json_info_files -maxdepth 1 -type f -printf '%f %s\n' 2>/dev/null | LC_ALL=C sort; } > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/.image_install; }; }
+make[5]: Entering directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/rtl9617c/image'
+make[5]: Nothing to be done for 'compile'.
+aarch64-openwrt-linux-musl-cpp -nostdinc -x assembler-with-cpp  -I/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/arch/arm64/boot/dts -I/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/arch/arm64/boot/dts/include -I/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/include/ -I/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/scripts/dtc/include-prefixes -undef -D__DTS__  -o /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/image-rtl9617c-pt1570-h10-ct-2p5g.dtb.tmp ../dts/rtl9617c-pt1570-h10-ct-2p5g.dts
+rm -rf /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/target-dir-5f95abd6
+cp -fpR /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root.orig-rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/target-dir-5f95abd6
+/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/linux-6.18.64/scripts/dtc/dtc -O dtb -i../dts/ -Wno-interrupt_provider -Wno-unique_unit_address -Wno-unit_address_vs_reg -Wno-avoid_unnecessary_addr_size -Wno-alias_paths -Wno-graph_child_address -Wno-simple_bus_reg    -o /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/image-rtl9617c-pt1570-h10-ct-2p5g.dtb /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/image-rtl9617c-pt1570-h10-ct-2p5g.dtb.tmp
+rm -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/image-rtl9617c-pt1570-h10-ct-2p5g.dtb.tmp
+mkdir -p /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/bin/targets/rtl9617c/generic /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/tmp
+rm -rf /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/json_info_files
+/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/mksquashfs4 /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/root.squashfs -nopad -noappend -root-owned -comp xz -Xpreset 9 -Xe -Xlc 0 -Xlp 2 -Xpb 2  -b 256k -p '/dev d 755 0 0' -p '/dev/console c 600 0 0 5 1' -no-xattrs -block-readers 4 -small-readers 4
+rm -f /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/youhua_pt1570_h10_ct_2p5g-kernel.bin
+cp /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/Image /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/youhua_pt1570_h10_ct_2p5g-kernel.bin
+/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/gzip -f -9n -c /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/youhua_pt1570_h10_ct_2p5g-kernel.bin  > /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/youhua_pt1570_h10_ct_2p5g-kernel.bin.new
+Pseudo file "dev" exists in source filesystem "/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/root-rtl9617c/dev".
+Ignoring, exclude it (-e/-ef) to override.
+Parallel mksquashfs: Using 4 processors
+Creating 4.0 filesystem on /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/root.squashfs, block size 262144.
+[|                                                               ]   0/781   0%IPKG_INSTROOT=/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/target-dir-5f95abd6 /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/fakeroot /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/host/bin/apk --root /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/build_dir/target-aarch64_cortex-a53_musl/linux-rtl9617c_generic/target-dir-5f95abd6 --keys-dir /home/runner/work/pt1570-h10-ct/pt1570-h10-ct --no-logfile --preserve-env --no-scripts --repositories-file /dev/null --repository file:///home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/packages/rtl9617c/packages.adb add fitblk rtl9617c-pon-control luci-app-rtl9617c-pon luci-app-rtl9617c-qos-v2 rtl9617c-pe-offload luci-app-rtl9617c-pe luci-theme-argon kmod-gpio-button-hotplug wpad-mbedtls kmod-rtw89-8852ce kmod-rtw89-8192xbe luci-i18n-base-zh-cn luci-i18n-firewall-zh-cn luci-i18n-package-manager-zh-cn luci-i18n-rtl9617c-pon-zh-cn luci-i18n-rtl9617c-qos-v2-zh-cn luci-i18n-rtl9617c-pe-zh-cn luci-mod-system uhttpd uhttpd-mod-ubus iperf3 ethtool ip-full tc curl htop openssl-util mtr socat conntrack-tools
+ERROR: unable to select packages:
+  conntrack-tools (no such package):
+    required by: world[conntrack-tools]
+  mtr (no such package):
+    required by: world[mtr]
+make[5]: *** [/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/include/image.mk:385: target-dir-5f95abd6] Error 2
+make[5]: *** Waiting for unfinished jobs....
+[===============================================================/] 822/822 100%
+
+Exportable Squashfs 4.0 filesystem, xz compressed, data block size 262144
+	compressed data, compressed metadata, compressed fragments,
+	no xattrs, compressed ids
+	duplicates are removed
+Filesystem size 5362.34 Kbytes (5.24 Mbytes)
+	31.57% of uncompressed filesystem size (16984.40 Kbytes)
+Inode table size 7978 bytes (7.79 Kbytes)
+	22.10% of uncompressed inode table size (36107 bytes)
+Directory table size 11050 bytes (10.79 Kbytes)
+	49.96% of uncompressed directory table size (22118 bytes)
+Number of duplicate files found 11
+Number of inodes 1084
+Number of files 755
+Number of fragments 32
+Number of symbolic links 208
+Number of device nodes 1
+Number of fifo nodes 0
+Number of socket nodes 0
+Number of directories 120
+Number of hard-links 0
+Number of ids (unique uids + gids) 1
+Number of uids 1
+	root (0)
+Number of gids 1
+	root (0)
+make[5]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/rtl9617c/image'
+make[4]: *** [Makefile:20: install] Error 2
+make[4]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux/rtl9617c'
+make[3]: *** [Makefile:12: install] Error 2
+make[3]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/target/linux'
+time: target/linux/install#19.51#10.54#20.21
+    ERROR: target/linux failed to build.
+make[2]: *** [target/Makefile:30: target/linux/install] Error 1
+make[2]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct'
+make[1]: *** [target/Makefile:26: /home/runner/work/pt1570-h10-ct/pt1570-h10-ct/staging_dir/target-aarch64_cortex-a53_musl/stamp/.target_install] Error 2
+make[1]: Leaving directory '/home/runner/work/pt1570-h10-ct/pt1570-h10-ct'
+make: *** [/home/runner/work/pt1570-h10-ct/pt1570-h10-ct/include/toplevel.mk:272: world] Error 2
+
+=== bin 目录结构 ===
+bin
+bin/packages
+bin/packages/aarch64_cortex-a53
+bin/packages/aarch64_cortex-a53/rtl9617c
+bin/packages/aarch64_cortex-a53/rtl9617c/luci-i18n-rtl9617c-pe-zh-cn-26.337.55617~e153442.apk
+bin/packages/aarch64_cortex-a53/rtl9617c/rtl9617c-pon-control-0.11.0-r3.apk
+bin/packages/aarch64_cortex-a53/rtl9617c/rtl9617c-pe-offload-3.1.0-r2.apk
+bin/packages/aarch64_cortex-a53/rtl9617c/luci-app-rtl9617c-pe-2.1.0-r1.apk
+bin/packages/aarch64_cortex-a53/rtl9617c/luci-i18n-rtl9617c-pon-zh-cn-26.339.34069~ecaa73f.apk
+bin/packages/aarch64_cortex-a53/rtl9617c/luci-app-rtl9617c-pon-0.11.0-r23.apk
+bin/packages/aarch64_cortex-a53/rtl9617c/luci-i18n-rtl9617c-qos-v2-zh-cn-2.0.0-r11.apk
+bin/packages/aarch64_cortex-a53/rtl9617c/luci-app-rtl9617c-qos-v2-2.0.0-r11.apk
+bin/packages/aarch64_cortex-a53/packages
+bin/packages/aarch64_cortex-a53/packages/libiperf3-3.22.1-r1.apk
+bin/packages/aarch64_cortex-a53/packages/cgi-io-2026.07.21~31cb3c89-r1.apk
+bin/packages/aarch64_cortex-a53/packages/htop-3.5.3-r1.apk
+bin/packages/aarch64_cortex-a53/packages/libcurl4-8.23.0-r2.apk
+bin/packages/aarch64_cortex-a53/packages/curl-8.23.0-r2.apk
+bin/packages/aarch64_cortex-a53/packages/socat-1.8.1.3-r1.apk
+bin/packages/aarch64_cortex-a53/packages/iperf3-3.22.1-r1.apk
+bin/packages/aarch64_cortex-a53/packages/libnghttp2-14-1.70.0-r1.apk
+bin/packages/aarch64_cortex-a53/luci
+bin/packages/aarch64_cortex-a53/luci/luci-lib-uqr-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/ucode-mod-html-1.apk
+bin/packages/aarch64_cortex-a53/luci/luci-theme-bootstrap-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/liblucihttp0-2023.03.15~9b5b683f-r1.apk
+bin/packages/aarch64_cortex-a53/luci/luci-i18n-base-zh-cn-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-proto-ppp-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-light-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-app-package-manager-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-mod-network-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/rpcd-mod-luci-20261111-r1.apk
+bin/packages/aarch64_cortex-a53/luci/luci-mod-admin-full-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/rpcd-mod-rrdns-20170710.apk
+bin/packages/aarch64_cortex-a53/luci/luci-mod-system-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-i18n-package-manager-zh-cn-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-proto-ipv6-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-mod-status-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/liblucihttp-ucode-2023.03.15~9b5b683f-r1.apk
+bin/packages/aarch64_cortex-a53/luci/luci-app-firewall-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-base-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-i18n-firewall-zh-cn-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/luci/luci-theme-argon-3.1.4-r20261113.apk
+bin/packages/aarch64_cortex-a53/luci/luci-26.328.10257~6839c87.apk
+bin/packages/aarch64_cortex-a53/base
+bin/packages/aarch64_cortex-a53/base/libnfnetlink0-1.0.2-r1.apk
+bin/packages/aarch64_cortex-a53/base/zlib-2.3.3-r2.apk
+bin/packages/aarch64_cortex-a53/base/libopenssl-conf-3.5.9-r2.apk
+bin/packages/aarch64_cortex-a53/base/ucode-mod-uci-2026.10.28~dfc64d41-r1.apk
+bin/packages/aarch64_cortex-a53/base/ca-bundle-20260816-r2.apk
+bin/packages/aarch64_cortex-a53/base/urandom-seed-3.apk
+bin/packages/aarch64_cortex-a53/base/jshn-2026.11.03~a396f38a-r1.apk
+bin/packages/aarch64_cortex-a53/base/getrandom-2026.11.15~b0635f42-r1.apk
+bin/packages/aarch64_cortex-a53/base/ucode-mod-rtnl-2026.10.28~dfc64d41-r1.apk
+bin/packages/aarch64_cortex-a53/base/uci-2025.12.02~66127cd7-r1.apk
+bin/packages/aarch64_cortex-a53/base/libbpf1-1.8.0-r1.apk
+bin/packages/aarch64_cortex-a53/base/ip-full-7.3.0-r1.apk
+bin/packages/aarch64_cortex-a53/base/iw-6.17-r1.apk
+bin/packages/aarch64_cortex-a53/base/jansson4-2.15.1-r1.apk
+bin/packages/aarch64_cortex-a53/base/ucode-mod-math-2026.10.28~dfc64d41-r1.apk
+bin/packages/aarch64_cortex-a53/base/libnetfilter-conntrack3-1.1.1-r1.apk
+bin/packages/aarch64_cortex-a53/base/libmnl0-1.0.5-r2.apk
+bin/packages/aarch64_cortex-a53/base/wpad-mbedtls-2026.08.07~831364bf-r7.apk
+bin/packages/aarch64_cortex-a53/base/logd-2026.11.15~b0635f42-r1.apk
+bin/packages/aarch64_cortex-a53/base/libnftnl11-1.3.2-r1.apk
+bin/packages/aarch64_cortex-a53/base/urngd-2025.10.03~f17e33d9-r1.apk
+bin/packages/aarch64_cortex-a53/base/odhcp6c-2026.06.27~10a52220-r4.apk
+bin/packages/aarch64_cortex-a53/base/ucode-mod-nl80211-2026.10.28~dfc64d41-r1.apk
+bin/packages/aarch64_cortex-a53/base/procd-seccomp-2026.11.03~fb611687-r3.apk
+bin/packages/aarch64_cortex-a53/base/libmbedtls21-3.6.8-r1.apk
+bin/packages/aarch64_cortex-a53/base/libiwinfo20230701-2026.05.26~66bdd1a0-r1.apk
+bin/packages/aarch64_cortex-a53/base/nftables-json-1.1.7-r1.apk
+bin/packages/aarch64_cortex-a53/base/libubox20261103-2026.11.03~a396f38a-r1.apk
+bin/packages/aarch64_cortex-a53/base/wifi-scripts-1.0-r5.apk
+bin/packages/aarch64_cortex-a53/base/libblobmsg-json20261103-2026.11.03~a396f38a-r1.apk
+bin/packages/aarch64_cortex-a53/base/libnl-tiny1-2025.12.02~40493a65-r1.apk
+bin/packages/aarch64_cortex-a53/base/ucode-mod-uloop-2026.10.28~dfc64d41-r1.apk
+bin/packages/aarch64_cortex-a53/base/tc-tiny-7.3.0-r1.apk
+bin/packages/aarch64_cortex-a53/base/ucode-mod-fs-2026.10.28~dfc64d41-r1.apk
+bin/packages/aarch64_cortex-a53/base/terminfo-6.6.20260801-r2.apk
+
+=== 关键 .config 行 ===
+CONFIG_TARGET_rtl9617c=y
+CONFIG_TARGET_rtl9617c_generic=y
+CONFIG_TARGET_MULTI_PROFILE=y
+CONFIG_TARGET_PER_DEVICE_ROOTFS=y
+CONFIG_TARGET_DEVICE_rtl9617c_generic_DEVICE_youhua_pt1570_h10_ct_2p5g=y
+CONFIG_TARGET_DEVICE_PACKAGES_rtl9617c_generic_DEVICE_youhua_pt1570_h10_ct_2p5g=""
+CONFIG_PACKAGE_fitblk=m
+CONFIG_PACKAGE_kmod-rtw89=m
+CONFIG_PACKAGE_kmod-rtw89-8192xbe=m
+CONFIG_PACKAGE_kmod-rtw89-8852ce=m
+CONFIG_PACKAGE_kmod-rtw89-pci=m
+CONFIG_PACKAGE_luci-theme-argon=m
+CONFIG_PACKAGE_wpad-mbedtls=m
+CONFIG_PACKAGE_rtl9617c-pe-offload=m
+CONFIG_PACKAGE_rtl9617c-pon-control=m
+
+=== logs/ 明细（BUILD_LOG） ===
+logs/tools/xxhash/download.txt
+logs/tools/dosfstools/download.txt
+logs/tools/util-linux/download.txt
+logs/tools/libtool/download.txt
+logs/tools/elfutils/download.txt
+logs/tools/automake/download.txt
+logs/tools/expat/download.txt
+logs/tools/mtd-utils/download.txt
+logs/tools/lzma/download.txt
+logs/tools/padjffs2/download.txt
+logs/tools/cmake/download.txt
+logs/tools/firmware-utils/download.txt
+logs/tools/make-ext4fs/download.txt
+logs/tools/erofs-utils/download.txt
+logs/tools/missing-macros/download.txt
+logs/tools/mtools/download.txt
+logs/tools/cpio/download.txt
+logs/tools/bc/download.txt
+logs/tools/gnulib/download.txt
+logs/tools/flex/download.txt
+logs/tools/zip/download.txt
+logs/tools/squashfs4/download.txt
+logs/tools/zstd/download.txt
+logs/tools/autoconf-archive/download.txt
+logs/tools/mkimage/download.txt
+logs/tools/fakeroot/download.txt
+logs/tools/m4/download.txt
+logs/tools/findutils/download.txt
+logs/tools/sstrip/download.txt
+logs/tools/xz/download.txt
+logs/tools/e2fsprogs/download.txt
+logs/tools/pkgconf/download.txt
+logs/tools/ninja/download.txt
+logs/tools/flock/download.txt
+logs/tools/mpfr/download.txt
+logs/tools/libdeflate/download.txt
+logs/tools/ccache/download.txt
+logs/tools/quilt/download.txt
+logs/tools/mpc/download.txt
+logs/tools/bison/download.txt
